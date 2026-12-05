@@ -1,2 +1,2 @@
 * linguist-vendored
-*.pascal linguist-vendored=false
+*.* linguist-vendored=false
