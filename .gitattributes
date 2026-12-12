@@ -1,1 +1,2 @@
 *.inc linguist-language=Pascal
+*.bin linguist-language=Pascal
